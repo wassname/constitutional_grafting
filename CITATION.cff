@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Constitutional Grafting or the Musonius constitution in your research, please cite it as below."
+type: software
+title: "Constitutional Grafting: Cheap Character Training via Base-to-Instruct LoRA Grafting"
+authors:
+  - family-names: Clark
+    given-names: Michael J.
+    alias: wassname
+    affiliation: "AI Safety ANZ"
+    orcid: "https://orcid.org/0009-0008-9023-8720"
+repository-code: "https://github.com/wassname/constitutional_grafting"
+url: "https://wassname.github.io/constitutional_grafting/"
+license: MIT
+abstract: "Cheap open-weight character training by training LoRA adapters on a base model against a virtue-ethics constitution and grafting them onto the instruct model."
+keywords:
+  - ai-alignment
+  - character-training
+  - constitutional-ai
+  - lora
+  - virtue-ethics

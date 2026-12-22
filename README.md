@@ -363,3 +363,21 @@ flowchart LR
 ![WIP: chat recipes, target character against change in maths and small-task checks](slop/eval/character_tradeoff/tradeoff_main.png)
 
 **Work in progress.** Each point is one grafted model. The x-axis is how strongly judges prefer its answers to Instruct's, using our constitution's rubric. The y-axis is the change from Instruct, in percentage points, on maths (left) and on small format and instruction checks (right). Dashed lines join doses of the same recipe. Up and right is better on both. Ringed points are the best trade-offs found so far. The recipe above is "Three docs, answers rewritten against constitution ×1". Numbers and limits: [results.md](slop/eval/character_tradeoff/results.md).
+
+## License and citation
+
+This repository uses the [MIT License](LICENSE). Citation metadata is in [CITATION.cff](CITATION.cff).
+
+<details>
+<summary>How to cite</summary>
+
+```bibtex
+@software{clark2026constitutionalgrafting,
+  author = {Clark, Michael J.},
+  title  = {Constitutional Grafting: Cheap Character Training via Base-to-Instruct LoRA Grafting},
+  year   = {2026},
+  url    = {https://github.com/wassname/constitutional_grafting}
+}
+```
+
+</details>
