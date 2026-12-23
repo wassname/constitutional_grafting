@@ -1,5 +1,10 @@
 # Constitutional grafting 🍕
 
+> [!IMPORTANT]
+> **This repository is archived and superseded by [wassname/character-constitutions](https://github.com/wassname/character-constitutions).**
+>
+> Active code, constitutions, trained adapters, and side-by-side results are at [github.com/wassname/character-constitutions](https://github.com/wassname/character-constitutions), [constitutions.wassname.com](https://constitutions.wassname.com/), and the [Hugging Face collection](https://huggingface.co/collections/wassname/constitutional-characters-inkling-2-mini-6b28b3fb8ba8e5954279d511).
+
 **Cooks working - WIP.**
 
 **Hypothesis:** you can bake a new character into an open-weight model for under $500, by [grafting](https://arxiv.org/abs/2610.00767). This would be [good](https://wassname.com/agenda-character.html) because it would help us make AI moral characters, cheaper. In particular I hope that virtue ethics, ideally from constitutional principles, will generalize better than the current rules-based model specs. I hope to get this repo working cheaply enough that it's within the reach of individuals to shape AI character via virtue ethics in a constitution.
